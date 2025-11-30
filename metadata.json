@@ -1,0 +1,7 @@
+{
+  "name": "Checklist Inteligente",
+  "description": "Sistema inteligente de levantamento de riscos (Checklist), otimizado para dispositivos móveis e tablets.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
